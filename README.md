@@ -8,5 +8,5 @@ R. Mihai contribuie la proiectul RimbusTeam
 
 Echipa RimbusTeam este formată din K. Andrei și R. Mihai, elevi în grupa W2341.
 
-K. Andrei coordonează proiectul RimbusTeam.
 
+K. Andrei coordonează proiectul RimbusTeam, iar R. Mihai se ocupă de documentație.
